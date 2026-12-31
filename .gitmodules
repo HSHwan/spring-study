@@ -1,0 +1,15 @@
+[submodule "sources/spring-framework"]
+	path = sources/spring-framework
+	url = https://github.com/spring-projects/spring-framework.git
+[submodule "sources/spring-boot"]
+	path = sources/spring-boot
+	url = https://github.com/spring-projects/spring-boot.git
+[submodule "sources/spring-data-commons"]
+	path = sources/spring-data-commons
+	url = https://github.com/spring-projects/spring-data-commons.git
+[submodule "sources/spring-data-jpa"]
+	path = sources/spring-data-jpa
+	url = https://github.com/spring-projects/spring-data-jpa.git
+[submodule "sources/spring-security"]
+	path = sources/spring-security
+	url = https://github.com/spring-projects/spring-security.git
