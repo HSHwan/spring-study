@@ -1,0 +1,10 @@
+# IntelliJ IDEA local files
+.idea/
+*.iml
+/out/
+/experiments/out/
+
+# Operating system files
+.DS_Store
+Desktop.ini
+Thumbs.db
